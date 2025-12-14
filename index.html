@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ice-cream website</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="nav-bar">
+      <p class="logo">ConeZone</p>
+      <ul class="ul-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#flavor">Flavors</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="btn">
+      <a href="#order" class="btnn">order Now</a>
+      </div>  
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="text">
+        <h1>Scoops of Happiness in Every Bite</h1>
+        <p>At ConeZone, we serve happiness in every scoop with fresh ingredients and delightful flavors classic vanilla to exotic sundaes, discover ice creams that melt your heart.</p>
+        <div class="bttn">
+          <a href="#flavor" class="btn">Explore Flavour</a>
+        </div>
+      </div>
+      <div class="image">
+        <img src="image/home.page.png">
+      </div>
+    </section>
+   <section class="about-section" id="about">
+      <h1>About us</h1>
+      <div class="text-area">
+        <p>At ConeZone café is a welcoming shop where people can buy various frozen desserts, such as hard-packed, soft-serve, or gelato, served in cones, cups, or dishes. These establishments create a delightful atmosphere, often featuring a display case full of colorful flavors, allowing customers to choose from classics like vanilla and chocolate or more unique options. A visit to an ice cream café provides a sweet and creamy experience, perfect as a treat on a warm day or a delightful end to any outing. </p>
+      </div>
+    </section>
+    <section class="flavor" id="flavor">
+      <h1>Our Flavours</h1>
+      <p>Ice cream is one of the most commonly loved desserts on this planet</p>
+      <div class="Flavor-part">
+        <div class="flavor-section">
+          <img src="image/flavour.1.jpg" alt="">
+          <h3>Vanilla</h3>
+        <a href="#order" class="flavor-button">order Now</a>
+      </div>
+         <div class="flavor-section">
+          <img src="image/flavour.2.jpg" alt="">
+          <h3>Chocolate</h3>
+         <a href="#order" class="flavor-button">order Now</a>
+      </div>
+         <div class="flavor-section">
+          <img src="image/flavour.3.jpg" alt="">
+          <h3>Butterscotch</h3>
+          <a href="#order" class="flavor-button">order Now</a>
+      </div>
+         <div class="flavor-section">
+          <img src="image/flavour.4.jpg" alt="">
+          <h3>Stawberry</h3>
+          <a href="#order" class="flavor-button">order Now</a>
+      </div>
+         <div class="flavor-section">
+          <img src="image/flavour.5.jpg" alt="">
+          <h3>Pista</h3>
+          <a href="#order" class="flavor-button">order Now</a>
+      </div>
+         <div class="flavor-section">
+          <img src="image/flavour6.jpg" alt="">
+          <h3>Chocolate vanilla</h3>
+          <a href="#order" class="flavor-button">order Now</a>
+      </div>
+    </div>
+    </section>
+    
+
+      <section id="order" class="order">
+  <h2>Order Now</h2>
+  <form>
+    <!-- Customer Info -->
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="email" placeholder="Email Address">
+
+    <!-- Order Info -->
+    <label for="flavor">Select Flavor:</label>
+    <select id="flavor" required>
+      <option>Vanilla</option>
+      <option>Chocolate</option>
+      <option>Strawberry</option>
+      <option>Pista</option>
+      <option>Butterscotch</option>
+      <option>Chocolate Vanilla</option>
+    </select>
+
+    <label for="quantity">Quantity:</label>
+    <input type="number" id="quantity" min="1" max="10" value="1">
+
+    <p>Choose Size:</p>
+    <label><input type="radio" name="size" required> Cup</label>
+    <label><input type="radio" name="size"> Cone</label>
+    <label><input type="radio" name="size"> Sundae</label>
+    <label><input type="radio" name="size"> Family Pack</label>
+
+    <p>Extra Toppings:</p>
+    <label><input type="checkbox"> Nuts</label>
+    <label><input type="checkbox"> Chocolate Chips</label>
+    <label><input type="checkbox"> Caramel</label>
+    <label><input type="checkbox"> Sprinkles</label>
+
+    <!-- Delivery Info -->
+    <textarea placeholder="Delivery Address"></textarea>
+
+    <p>Delivery Method:</p>
+    <label><input type="radio" name="delivery"> Home Delivery</label>
+    <label><input type="radio" name="delivery"> Pick Up</label>
+
+    <label for="time">Preferred Time:</label>
+    <input type="datetime-local" id="time">
+
+    <!-- Submit -->
+    <button type="submit">Place Order</button>
+  </form>
+</section>
+   <section class="contact-us">
+    <h1>Contact us</h1>
+       <div class="contact-form">
+      <div>
+        <input class="name" type="text" name="name" placeholder="Enter your name">
+      </div>
+      <div>
+        <input class="name" type="email" name="email" id="mail" placeholder="Enter your Email Address">
+      </div>
+      <div>
+        <textarea name="text" id="area" cols="30" rows="10" placeholder="Message"></textarea>
+      </div>
+      <div>
+        <button class="btn">Send Message</button>
+      </div>
+    </div>
+  </section>
+   </section>
+   <!-- 🌸 Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>ConeZone</h3>
+      <p>Serving happiness in every scoop! Freshly made ice creams with love. ❄🍦</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#special">Special Offers</a></li>
+        <li><a href="#order">Order Now</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>📍 Main Street, Lahore</p>
+      <p>📞 +92 300 1234567</p>
+      <p>📧 support@conezone.com</p>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow Us</h4>
+      <a href="#">🌐 Facebook</a><br>
+      <a href="#">📷 Instagram</a><br>
+      <a href="#">🐦 Twitter</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 ConeZone | All Rights Reserved 🍨</p>
+  </div>
+</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

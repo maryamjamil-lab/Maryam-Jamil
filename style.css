@@ -1,0 +1,305 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+html{
+  scroll-behavior: smooth;
+}
+.logo{
+  font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 32px;
+  color: white;
+}
+.nav-bar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  background-color: rgb(247, 110, 174);
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.ul-list a{
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: "Dongle-light";
+  transition: 0.15s;
+}
+.ul-list a:hover{
+   color: black;
+}
+.ul-list{
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+.ul-list li{
+  list-style: none;
+
+}
+.btn{
+  background: rgb(247, 110, 174);
+  border-width: 2px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 12px;
+  border: rgb(247, 110, 174);
+  border-style: solid;
+  color: white;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  align-items: center;
+  margin-top: 14px;
+  
+}
+.btnn{
+ background: rgb(247, 110, 174);
+  border-width: 2px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 12px;
+  border: white;
+  border-style: solid;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  align-items: center;
+  text-decoration: none;
+  align-items: center;
+  display: flex;
+}
+.hero{
+  background-color: rgb(252, 227, 231);
+  padding-top: 45px;
+  padding-bottom: 100px;
+  display: flex;
+  justify-content: space-around;
+}
+.text h1{
+  font-family: "DynaPuff", system-ui;
+  font-size: 32px;
+  margin-bottom: 45px;
+  color: rgb(247, 110, 174);
+}
+.text p{
+  font-size: 18px;
+  width: 690px;
+  font-family: arial;
+  font-style: oblique;
+  margin-bottom: 15px;
+}
+.text{
+  margin-top: 200px;
+}
+.image img{
+  width: 450px;
+  transform: scale(1.2) rotate(-5deg);
+}
+.flavor{
+  background-color: rgb(245, 245, 245);
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+.flavor h1{
+  font-family: "Dongle-light";
+  font-size: 30px;
+  align-items: center;
+  text-align: center;
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+.flavor-button{
+   background: rgb(247, 110, 174);
+  border-width: 2px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 12px;
+  border: white;
+  border-style: solid;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  align-items: center;
+  text-decoration: none;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+.flavor p{
+  font-size: 22px;
+  align-items: center;
+  text-align: center;
+  margin-top: 12px;
+}
+.flavor img{
+  width: 200px;
+  border-radius: 120px;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 1s;
+}
+.flavor img:hover{
+  transform: scale(1.1);
+}
+.flavor h3{
+  font-family: arial;
+  font-size: 22px;
+  align-items: center;
+  margin-top: 15px;
+}
+.Flavor-part{
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  margin-top: 80px;
+  margin-bottom: 50px;
+}
+.about-section h1{
+  font-family: "Dongle-light";
+  font-size: 30px;
+  align-items: center;
+  text-align: center;
+  margin-top: 12px;
+}
+.text-area p{
+  width: 500px;
+  font-size: 18px;
+  font-family: arial;
+  font-style: oblique;
+  line-height: 1.4;
+}
+.text-area{
+  text-align: center;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  padding-top: 20px;
+  padding-bottom: 22px;
+}
+.order {
+  padding: 50px 20px;
+  background: #fff0f5;
+  text-align: center;
+}
+
+.order form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left;
+}
+
+.order input, 
+.order select, 
+.order textarea, 
+.order button {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.order button {
+  background: rgba(247, 110, 174, 0.8);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order button:hover {
+  background: rgba(247, 110, 174, 1);
+}
+.contact-us h1{
+  font-family: "Dongle-light";
+  font-size: 30px;
+  align-items: center;
+  text-align: center;
+  margin-top: 12px;
+}
+.name{
+  width: 700px;
+  height: 35px;
+  margin-top: 20px;
+  border-style: solid;
+  border-color: rgb(210, 210, 210);
+  border-radius: 8px;
+  font-size: 18px;
+  padding-left: 14px;
+}
+#area{
+  width: 700px;
+   margin-top: 20px;
+  border-style: solid;
+  border-color: rgb(197, 194, 194);
+  border-radius: 8px;
+  font-size: 18px;
+  padding-left: 14px;
+}
+.contact-form{
+ text-align: center;
+ align-items: center;
+ margin-bottom: 40px;
+}
+.btn:hover{
+  opacity: 0.7;
+}
+.btn:active{
+  opacity: 0.3;
+}
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer h3, .footer h4 {
+  color: rgb(247, 110, 174); /* pink theme */
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: rgb(247, 110, 174);
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  margin-top: 20px;
+  padding-top: 15px;
+  font-size: 14px;
+  color: #aaa;
+}
+.about-section, .flavor, .order, .contact-us, .footer {
+  opacity: 0;
+  transform: translateY(50px);
+}
